@@ -842,7 +842,7 @@
 		"name": "HangulPlanet",
 		"site": "https://hangulplanet.com",
 		"lang": "English",
-		"version": "2.3.1",
+		"version": "2.4.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/HangulPlanet.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/hangulplanet/icon.png"
 	},
@@ -2427,9 +2427,9 @@
 		"name": "MeioNovel",
 		"site": "https://meionovels.com/",
 		"lang": "Bahasa Indonesia",
-		"version": "2.4.2",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/indonesian/MeioNovel[madara].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/madara/meionovel/icon.png"
+		"version": "3.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/indonesian/meionovel.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/id/meionovel/icon.png"
 	},
 	{
 		"id": "morenovel",
