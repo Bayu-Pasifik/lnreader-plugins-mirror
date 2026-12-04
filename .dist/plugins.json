@@ -400,7 +400,7 @@
 		"name": "BloodcoreTL",
 		"site": "https://bloodcoretl.com",
 		"lang": "English",
-		"version": "1.0.1",
+		"version": "1.0.2",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/bloodcoretl.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/bloodcoretl/icon.png"
 	},
@@ -418,7 +418,7 @@
 		"name": "BoonNovel",
 		"site": "https://reader.boondollars.com",
 		"lang": "English",
-		"version": "1.0.0",
+		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/boonnovel.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/boonnovel/icon.png"
 	},
@@ -580,9 +580,9 @@
 		"name": "Divine Dao Library",
 		"site": "https://www.divinedaolibrary.com/",
 		"lang": "English",
-		"version": "1.1.2",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/divinedaolibrary.js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/divinedaolibrary/icon.png"
+		"version": "1.3.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/DivineDaoLibrary[fictioneer].js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/fictioneer/ddl.com/icon.png"
 	},
 	{
 		"id": "dearestrosalie",
@@ -849,9 +849,9 @@
 	{
 		"id": "hennoveltranslations",
 		"name": "Hen Novel Translations",
-		"site": "https://hennoveltranslations.org",
+		"site": "https://hennoveltranslations.com",
 		"lang": "English",
-		"version": "1.0.2",
+		"version": "1.0.4",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/hennoveltranslations.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/hennoveltranslations/icon.png"
 	},
@@ -1337,7 +1337,7 @@
 		"name": "Nightjar Reads",
 		"site": "https://nightjarreads.com",
 		"lang": "English",
-		"version": "1.0.0",
+		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/nightjarreads.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/nightjarreads/icon.png"
 	},
@@ -1725,7 +1725,7 @@
 		"name": "Ranobes",
 		"site": "https://ranobes.net",
 		"lang": "English",
-		"version": "2.0.3",
+		"version": "2.0.4",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/Ranobes[ranobes].js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/ranobes/ranobes/icon.png"
 	},
@@ -1815,7 +1815,7 @@
 		"name": "Royal Road",
 		"site": "https://www.royalroad.com/",
 		"lang": "English",
-		"version": "2.3.4",
+		"version": "2.3.5",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/royalroad.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/royalroad/icon.png"
 	},
@@ -2814,7 +2814,7 @@
 		"name": "Ranobes (RU)",
 		"site": "https://ranobes.com",
 		"lang": "Русский",
-		"version": "2.0.3",
+		"version": "2.0.4",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/russian/Ranobes(RU)[ranobes].js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/ranobes/ranobes/icon.png"
 	},
