@@ -616,7 +616,7 @@
 		"name": "Dragonholic",
 		"site": "https://dragonholictranslations.com",
 		"lang": "English",
-		"version": "3.0.1",
+		"version": "3.1.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/dragonholic.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/dragonholic/icon.png"
 	},
@@ -896,7 +896,7 @@
 		"name": "Indra Translations",
 		"site": "https://indratranslations.com",
 		"lang": "English",
-		"version": "1.3.1",
+		"version": "1.4.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/indraTranslations.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/indratranslations/icon.png"
 	},
@@ -1436,7 +1436,7 @@
 		"name": "NovelDex",
 		"site": "https://noveldex.io",
 		"lang": "English",
-		"version": "1.0.2",
+		"version": "1.1.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/noveldex.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/noveldex/icon.png"
 	},
@@ -1683,6 +1683,15 @@
 		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/pinkmuffintl.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/pinkmuffintl/icon.png"
+	},
+	{
+		"id": "primodialtranslation",
+		"name": "Primodial Translation",
+		"site": "https://primodialtranslation.com/",
+		"lang": "English",
+		"version": "1.1.13",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/PrimodialTranslation[lightnovelwp].js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/lightnovelwp/primodialtranslation/icon.png"
 	},
 	{
 		"id": "prizmatranslation",
@@ -2112,7 +2121,7 @@
 		"name": "We Tried TLS",
 		"site": "https://wetriedtls.com",
 		"lang": "English",
-		"version": "1.0.6",
+		"version": "1.1.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/wetriedtls.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/wetriedtls/icon.png"
 	},
