@@ -270,24 +270,6 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/madara/1stkissnovel/icon.png"
 	},
 	{
-		"id": "allnovel",
-		"name": "AllNovel",
-		"site": "https://novelfull.com/",
-		"lang": "English",
-		"version": "2.3.6",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/AllNovel[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/allnovel/icon.png"
-	},
-	{
-		"id": "anf.net",
-		"name": "AllNovelFull",
-		"site": "https://novgo.net/",
-		"lang": "English",
-		"version": "2.3.5",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/AllNovelFull[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/anf.net/icon.png"
-	},
-	{
 		"id": "animeanyway",
 		"name": "Anime Anyway",
 		"site": "https://animeanyway.com/",
@@ -310,7 +292,7 @@
 		"name": "Archive Of Our Own",
 		"site": "https://archiveofourown.org/",
 		"lang": "English",
-		"version": "1.1.0",
+		"version": "1.2.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/ao3.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/ao3/icon.png"
 	},
@@ -432,6 +414,15 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/borntobenovel/icon.png"
 	},
 	{
+		"id": "botitranslation",
+		"name": "Boti Translation",
+		"site": "https://www.botitranslation.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/botitranslation.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/botitranslation/icon.png"
+	},
+	{
 		"id": "boxnovel",
 		"name": "BoxNovel",
 		"site": "https://novelnice.com/",
@@ -441,6 +432,15 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/madara/boxnovel/icon.png"
 	},
 	{
+		"id": "brightnovels",
+		"name": "Bright Novels",
+		"site": "https://brightnovels.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/brightnovels.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/brightnovels/icon.png"
+	},
+	{
 		"id": "bronstl",
 		"name": "BronsTL",
 		"site": "https://bronstl.com",
@@ -448,6 +448,15 @@
 		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/bronstl.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/bronstl/icon.png"
+	},
+	{
+		"id": "bunkobon",
+		"name": "Bunkobon",
+		"site": "https://bunkobon.moe",
+		"lang": "English",
+		"version": "1.0.1",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/bunkobon.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/bunkobon/icon.png"
 	},
 	{
 		"id": "cclawtranslations",
@@ -540,6 +549,15 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/crimsonscrolls/icon.png"
 	},
 	{
+		"id": "curspe",
+		"name": "Curspe",
+		"site": "https://curspe.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/curspe.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/curspe/icon.png"
+	},
+	{
 		"id": "daoistquest",
 		"name": "Daoist Quest",
 		"site": "https://daoist.quest",
@@ -610,6 +628,15 @@
 		"version": "1.1.13",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/DobyNovels[lightnovelwp].js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/lightnovelwp/dobynovels/icon.png"
+	},
+	{
+		"id": "dobytranslations",
+		"name": "Doby Translations",
+		"site": "https://dobytranslations.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/dobytranslations.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/dobytranslations/icon.png"
 	},
 	{
 		"id": "dragonholic",
@@ -799,15 +826,6 @@
 		"version": "4.0.0",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/faqwikius.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/faqwikius/icon.png"
-	},
-	{
-		"id": "FWN.com",
-		"name": "Free Web Novel",
-		"site": "https://freewebnovel.com/",
-		"lang": "English",
-		"version": "2.3.10",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/FreeWebNovel[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/fwn.com/icon.png"
 	},
 	{
 		"id": "galaxytranslations",
@@ -1018,15 +1036,6 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/leafstudio/icon.png"
 	},
 	{
-		"id": "libread",
-		"name": "Lib Read",
-		"site": "https://libread.com/",
-		"lang": "English",
-		"version": "2.3.7",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/LibRead[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/libread/icon.png"
-	},
-	{
 		"id": "lightnovelcave",
 		"name": "LightNovelCave",
 		"site": "https://www.lightnovelcave.com/",
@@ -1034,15 +1043,6 @@
 		"version": "1.0.2",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/LightNovelCave[webnovelworld].js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/webnovelworld/lightnovelcave/icon.png"
-	},
-	{
-		"id": "lightnovelplus",
-		"name": "LightNovelPlus",
-		"site": "https://lightnovelplus.com/",
-		"lang": "English",
-		"version": "2.3.4",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/LightNovelPlus[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/lightnovelplus/icon.png"
 	},
 	{
 		"id": "lightnovelpubvip",
@@ -1450,15 +1450,6 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/novelfire/novelfire/icon.png"
 	},
 	{
-		"id": "novelfull",
-		"name": "NovelFull",
-		"site": "https://novelfull.com/",
-		"lang": "English",
-		"version": "2.3.4",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/NovelFull[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/novelfull/icon.png"
-	},
-	{
 		"id": "novelhall",
 		"name": "Novel Hall",
 		"site": "https://novelhall.com/",
@@ -1502,6 +1493,15 @@
 		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/novelito.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/novelito/icon.png"
+	},
+	{
+		"id": "novellunar",
+		"name": "Novellunar",
+		"site": "https://novellunar.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/novellunar.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/novellunar/icon.png"
 	},
 	{
 		"id": "novelmultiverse",
@@ -1549,15 +1549,6 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/novelfire/novelphoenix/icon.png"
 	},
 	{
-		"id": "novelping",
-		"name": "Novel Ping",
-		"site": "https://novelping.com/",
-		"lang": "English",
-		"version": "2.3.4",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/NovelPing[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/novelping/icon.png"
-	},
-	{
 		"id": "novelrest",
 		"name": "NovelRest",
 		"site": "https://novelrest.vercel.app",
@@ -1565,6 +1556,15 @@
 		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/novelrest.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/novelrest/icon.png"
+	},
+	{
+		"id": "novelscroll",
+		"name": "NovelScroll",
+		"site": "https://novelscroll.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/novelscroll.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/novelscroll/icon.png"
 	},
 	{
 		"id": "novelshort",
@@ -1775,15 +1775,6 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/readingpia/icon.png"
 	},
 	{
-		"id": "readnovelfull",
-		"name": "ReadNovelFull",
-		"site": "https://readnovelfull.com/",
-		"lang": "English",
-		"version": "2.3.4",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/ReadNovelFull[readnovelfull].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/readnovelfull/readnovelfull/icon.png"
-	},
-	{
 		"id": "rechapters",
 		"name": "ReChapters",
 		"site": "https://www.rechapters.com",
@@ -1964,6 +1955,15 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/madara/tangerinearchive/icon.png"
 	},
 	{
+		"id": "taptotale",
+		"name": "TapToTale",
+		"site": "https://taptotale.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/taptotale.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/taptotale/icon.png"
+	},
+	{
 		"id": "taxingcorn117stranslations",
 		"name": "TaxingCorn117's Translations",
 		"site": "https://taxingcorn117stranslations.wordpress.com",
@@ -1980,6 +1980,15 @@
 		"version": "1.0.1",
 		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/tensurafan.js",
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/tensurafan/icon.png"
+	},
+	{
+		"id": "thesuniscold",
+		"name": "The Sun Is Cold",
+		"site": "https://thesuniscold.translatednovels.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/thesuniscold.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/thesuniscold/icon.png"
 	},
 	{
 		"id": "tinytranslation",
@@ -2117,6 +2126,15 @@
 		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/webnovelworld/webnovelworld/icon.png"
 	},
 	{
+		"id": "weebsread",
+		"name": "WeebsRead",
+		"site": "https://www.weebsread.com/",
+		"lang": "English",
+		"version": "1.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/weebsread.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/weebsread/icon.png"
+	},
+	{
 		"id": "wetriedtls",
 		"name": "We Tried TLS",
 		"site": "https://wetriedtls.com",
@@ -2229,9 +2247,9 @@
 		"name": "WuxiaWorld.Site",
 		"site": "https://wuxiaworld.site/",
 		"lang": "English",
-		"version": "2.4.1",
-		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/WuxiaWorldSite[madara].js",
-		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/multisrc/madara/wuxiaworld.site/icon.png"
+		"version": "3.0.0",
+		"url": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/.js/src/plugins/english/wuxiaworldsite.js",
+		"iconUrl": "https://raw.githubusercontent.com/Bayu-Pasifik/lnreader-plugins-mirror/plugins/v3.0.0/public/static/src/en/wuxiaworld.site/icon.png"
 	},
 	{
 		"id": "wwaraitai",
